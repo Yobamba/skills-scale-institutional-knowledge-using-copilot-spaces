@@ -1,6 +1,8 @@
 # OctoAcme — Project Management Processes
 
-Summary
+Overview
+
+This document is the entry point for OctoAcme’s project management process documentation in the `docs/` folder. It summarizes how OctoAcme runs projects, the roles involved, and the key artifacts that guide planning, execution, release, and continuous improvement.
 
 OctoAcme runs cross-functional projects using an iterative, customer-first approach that emphasizes clear ownership, measurable outcomes, and lightweight artifacts. Work begins with a focused initiation step (a Project One-pager, stakeholder alignment, and a go/no‑go decision), then moves into planning where the team breaks approved initiatives into shippable increments, defines a Definition of Done, and captures risks and dependencies. Execution follows a visible workflow on the project board and a CI-first, small-PR pull request process to keep changes safe and reviewable.
 
