@@ -1,7 +1,5 @@
 # OctoAcme — Project Management Processes
 
-Status: Ready for pull request (prepared by Copilot)
-
 Summary
 
 OctoAcme runs cross-functional projects using an iterative, customer-first approach that emphasizes clear ownership, measurable outcomes, and lightweight artifacts. Work begins with a focused initiation step (a Project One-pager, stakeholder alignment, and a go/no‑go decision), then moves into planning where the team breaks approved initiatives into shippable increments, defines a Definition of Done, and captures risks and dependencies. Execution follows a visible workflow on the project board and a CI-first, small-PR pull request process to keep changes safe and reviewable.
@@ -28,8 +26,6 @@ Docs (links)
   - docs/octoacme-risks-and-communication.md
 - octoacme-roles-and-personas.md — Role summaries and responsibilities
   - docs/octoacme-roles-and-personas.md
-
-This version was committed to the `docs/add-readme` branch in preparation for the pull request.
 
 Suggested next steps
 
